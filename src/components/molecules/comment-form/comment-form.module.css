@@ -1,0 +1,35 @@
+.form {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+  max-width: var(--layout-reading-max);
+}
+
+.form textarea {
+  width: 100%;
+  resize: vertical;
+  border: var(--border-width-default) solid var(--color-border);
+  border-radius: var(--radius-surface);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.form button {
+  min-height: var(--size-form-control);
+  border: 0;
+  border-radius: var(--radius-surface);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  cursor: pointer;
+}
+
+.form button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.error {
+  color: var(--color-danger);
+}

@@ -1,0 +1,28 @@
+.form {
+  display: grid;
+  gap: var(--space-3);
+  max-width: var(--size-login-form);
+}
+
+.form input {
+  width: 100%;
+  min-height: var(--size-form-control);
+  border: var(--border-width-default) solid var(--color-border);
+  border-radius: var(--radius-surface);
+  padding-inline: var(--space-3);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.form button {
+  min-height: var(--size-form-control);
+  border: 0;
+  border-radius: var(--radius-surface);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  cursor: pointer;
+}
+
+.error {
+  color: var(--color-danger);
+}
